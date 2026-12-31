@@ -1,6 +1,6 @@
 # Nexora — Modern Financial Intelligence Dashboard
 
-Dibuat oleh [Lalu Arif Trasna Ashari](https://github.com/LALUARIFTA)
+Dibuat oleh [Lalu Arif Trasna Ashari](https://github.com/LALUARIFTA) · [Portofolio](https://porto.laluarif.site/)
 
 A responsive financial dashboard template built with HTML, CSS, and vanilla JavaScript. No build step required.
 
